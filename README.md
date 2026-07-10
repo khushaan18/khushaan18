@@ -231,5 +231,4 @@ Generative AI · Large Language Models · Agentic AI · Retrieval-Augmented Gene
 <p align="center">
   <a href="mailto:khushaansaini62@gmail.com"><img src="https://img.shields.io/badge/Email-khushaansaini62%40gmail.com-blue?style=for-the-badge&logo=gmail" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/khushaan-saini-86a0ba275"><img src="https://img.shields.io/badge/LinkedIn-khushaan--saini-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://github.com/khushaan18"><img src="https://img.shields.io/badge/GitHub-khushaan18-black?style=for-the-badge&logo=github" alt="GitHub" /></a>
 </p>

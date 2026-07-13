@@ -98,7 +98,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 LangGraph Agentic AI Chatbot System
+### 🤖 [LangGraph Agentic AI Chatbot System](https://github.com/khushaan18/Agentic-AI-Chatbot)
 
 A multi-agent AI application with 3 LangGraph pipelines — a basic chatbot, a web-search-augmented chatbot, and an automated AI news summarizer.
 
@@ -117,7 +117,7 @@ A multi-agent AI application with 3 LangGraph pipelines — a basic chatbot, a w
 </td>
 <td width="50%" valign="top">
 
-### ✍️ Blog Generation Agentic AI — FastAPI Service
+### ✍️ [Blog Generation Agentic AI — FastAPI Service](https://github.com/khushaan18/agentic-ai-blog-generation)
 
 A REST API built with FastAPI and Uvicorn that runs a LangGraph pipeline to generate full blog posts (600–800 words) from a topic and optional target language.
 

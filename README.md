@@ -92,69 +92,80 @@
 
 ---
 
-## 🌟 Featured Projects
+
+## 🌟 Featured AI Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 [LangGraph Agentic AI Chatbot System](https://github.com/khushaan18/Agentic-AI-Chatbot)
+### 🧠 [Adaptive RAG](https://github.com/khushaan18/adaptive-rag)
 
-A multi-agent AI application with 3 LangGraph pipelines — a basic chatbot, a web-search-augmented chatbot, and an automated AI news summarizer.
+An intelligent Retrieval-Augmented Generation system that adapts its retrieval strategy based on user queries.
 
 **Highlights**
-- 🔀 Conditional graph routing — the agent autonomously invokes Tavily search tools and loops back to the LLM for answer synthesis
-- 📰 3-node sequential news pipeline (fetch → summarize → save) with a Streamlit UI, dynamic sidebar, and streamed chat
-- ⚡ Reduced manual news aggregation time by **70%** in testing
+- 🔀 Dynamic routing based on user queries
+- 🔍 Context-aware information retrieval
+- 🎯 Designed to improve response relevance and reliability
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Tavily-000000?style=flat-square" alt="" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-8A2BE2?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
 
-### ✍️ [Blog Generation Agentic AI — FastAPI Service](https://github.com/khushaan18/agentic-ai-blog-generation)
+### ✍️ [Agentic AI Blog Generator](https://github.com/khushaan18/agentic-ai-blog-generation)
 
-A REST API built with FastAPI and Uvicorn that runs a LangGraph pipeline to generate full blog posts (600–800 words) from a topic and optional target language.
+An AI-powered REST API that generates structured, multilingual blog posts using LangGraph workflows.
 
 **Highlights**
-- 🧩 Two graph variants — a topic graph (title → content) and a language graph with conditional routing to Hindi or French translation nodes
-- 🛡️ Type-safe LLM responses via Pydantic `BaseModel` with LangChain structured output
-- 📊 LangSmith integration for full pipeline observability — **100%** of API calls traced
+- 📝 Automated blog title and content generation
+- 🌐 Supports English, Hindi and French
+- 📊 Structured LLM outputs and workflow tracing with LangSmith
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/LangSmith-2A2A2A?style=flat-square&logo=langchain&logoColor=white" alt="" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square" />
+<img src="https://img.shields.io/badge/LangSmith-2A2A2A?style=flat-square" />
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 📄 [RAG-based Conversational Q&A Chatbot](https://github.com/khushaan18/RAG-Document-Q-A-With-Groq)
+### 🤖 [Agentic AI Chatbot](https://github.com/khushaan18/Agentic-AI-Chatbot)
 
-A RAG pipeline indexing 500+ document chunks across FAISS and ChromaDB as dual vector stores with Hugging Face embeddings.
+An AI chatbot system featuring conversational AI, web search and automated news summarization.
 
 **Highlights**
-- 🎯 Semantic retrieval precision above **90%** on benchmark queries
-- 🧠 Multi-turn conversational memory for context retention across queries
-- ⚡ Groq API for low-latency inference — under **800ms** average response time
-- 💬 Interactive chatbot interface deployed with Gradio using LangChain LCEL prompt pipelines
+- 🔀 Conditional routing and autonomous tool calling
+- 🌐 Web search integration using Tavily
+- 📰 Automated news retrieval and summarization
+- 💬 Interactive Streamlit interface
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/LCEL-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square&logo=chroma&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+<img src="https://img.shields.io/badge/Tavily-000000?style=flat-square" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 [CareerCraft AI](https://github.com/khushaan18/CareerCraft-AI)
+
+An AI-focused project in the career development domain.
+
+**Focus Areas**
+- 🤖 Applied Artificial Intelligence
+- 💼 Career-oriented AI solutions
+- ⚡ Practical applications of AI
+
+<img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=flat-square" />
+<img src="https://img.shields.io/badge/CareerTech-0077B5?style=flat-square" />
 
 </td>
 </tr>
@@ -162,16 +173,62 @@ A RAG pipeline indexing 500+ document chunks across FAISS and ChromaDB as dual v
 
 ---
 
-## 🧪 Other Projects
+## 📊 Featured Data Analytics Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [Next_Word_Predictor](https://github.com/khushaan18/Next_Word_Predictor) | Next word prediction using LSTM | `Python` `Jupyter Notebook` |
-| [ANN-Classification-Churn](https://github.com/khushaan18/ANN-Classification-Churn) | Customer churn classification using an Artificial Neural Network | `Python` `Jupyter Notebook` |
-| [ANN-Regression-Salary_Estimation](https://github.com/khushaan18/ANN-Regression-Salary_Estimation) | Salary estimation using an Artificial Neural Network regression model | `Python` `Jupyter Notebook` |
-| [SimpleRNN-Moviee-Review](https://github.com/khushaan18/SimpleRNN-Moviee-Review) | Movie review sentiment modeling using a Simple RNN | `Python` `Jupyter Notebook` |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☕ [Monday Coffee SQL Analysis](https://github.com/khushaan18/Monday-Coffee-SQL-Analysis)
+
+A SQL-based business analytics project focused on extracting actionable insights from coffee business data.
+
+**Focus Areas**
+- 📈 Business and sales performance analysis
+- 🗃️ SQL-based data exploration
+- 🎯 Data-driven business decision-making
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Data_Analytics-FF6F00?style=flat-square" />
+<img src="https://img.shields.io/badge/Business_Analytics-217346?style=flat-square" />
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 [E-Commerce Customer Analytics](https://github.com/khushaan18/E-Commerce-Customer-Analytics-)
+
+A data analytics project focused on understanding e-commerce customers and their purchasing behaviour.
+
+**Focus Areas**
+- 👥 Customer behaviour analysis
+- 📊 Purchasing patterns and business insights
+- 🎯 Data-driven customer strategies
+
+<img src="https://img.shields.io/badge/Data_Analytics-FF6F00?style=flat-square" />
+<img src="https://img.shields.io/badge/Customer_Analytics-0078D4?style=flat-square" />
+<img src="https://img.shields.io/badge/E_Commerce-7AB55C?style=flat-square" />
+
+</td>
+</tr>
+</table>
 
 ---
+
+## 🧪 Other AI, ML & Deep Learning Projects
+
+| Project | Description | Domain |
+|---|---|---|
+| [Fake Job Posting Detection](https://github.com/khushaan18/fake-job-posting-detection) | Detects fraudulent job postings using machine learning and NLP | `ML` `NLP` |
+| [RAG Document Q&A Chatbot](https://github.com/khushaan18/RAG-Document-Q-A-With-Groq) | Document-based question answering using vector stores and LLMs | `RAG` `LangChain` `Groq` |
+| [Conversational RAG with PDF Upload](https://github.com/khushaan18/Conversational-RAG-with-PDF-Upload) | Conversational question answering over uploaded PDF documents | `RAG` `LLM` |
+| [Student Placement Prediction](https://github.com/khushaan18/Student-Placement-Prediction-System) | Machine learning project for predicting student placement outcomes | `Machine Learning` |
+| [Customer Churn Prediction](https://github.com/khushaan18/ANN-Classification-Churn) | Predicts customer churn using an Artificial Neural Network | `ANN` `Classification` |
+| [Next Word Predictor](https://github.com/khushaan18/Next_Word_Predictor) | Predicts the next word in a text sequence using LSTM | `LSTM` `NLP` |
+| [Movie Review Sentiment Analysis](https://github.com/khushaan18/SimpleRNN-Moviee-Review) | Classifies movie review sentiments using a Simple RNN | `RNN` `NLP` |
+| [Salary Estimation](https://github.com/khushaan18/ANN-Regression-Salary_Estimation) | Estimates salaries using an ANN regression model | `ANN` `Regression` |
+
+---
+
 
 ## 🎓 Education
 
